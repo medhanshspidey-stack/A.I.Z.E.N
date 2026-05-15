@@ -1,0 +1,32 @@
+[package]
+name = "aizen-python"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "aizen_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+aizen-core = { path = "../aizen-core" }
+aizen-engine = { path = "../aizen-engine" }
+aizen-security = { path = "../aizen-security" }
+aizen-tools = { path = "../aizen-tools" }
+aizen-agents = { path = "../aizen-agents" }
+aizen-traces = { path = "../aizen-traces" }
+aizen-telemetry = { path = "../aizen-telemetry" }
+aizen-learning = { path = "../aizen-learning" }
+aizen-mcp = { path = "../aizen-mcp" }
+aizen-sessions = { path = "../aizen-sessions" }
+aizen-workflow = { path = "../aizen-workflow" }
+aizen-skills = { path = "../aizen-skills" }
+aizen-recipes = { path = "../aizen-recipes" }
+aizen-templates = { path = "../aizen-templates" }
+aizen-a2a = { path = "../aizen-a2a" }
+aizen-scheduler = { path = "../aizen-scheduler" }
+pyo3 = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }

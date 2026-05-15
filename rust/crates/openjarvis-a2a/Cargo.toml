@@ -1,0 +1,10 @@
+[package]
+name = "aizen-a2a"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aizen-core = { path = "../aizen-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }

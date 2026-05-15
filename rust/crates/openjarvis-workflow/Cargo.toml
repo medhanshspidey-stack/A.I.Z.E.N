@@ -1,0 +1,10 @@
+[package]
+name = "aizen-workflow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aizen-core = { path = "../aizen-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
